@@ -206,7 +206,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     k = k.substring(0, 20) + "-" + k.substring(20, 40);
     var edud = document.getElementById("eduid").value;
-    document.getElementById("examid").value = "exam-" + edud + "-" + k;
+    document.getElementById("examid").value = "id-" + edud + "-" + k;
   });
 
   $("#cridtwo").on("submit", function (event) {
