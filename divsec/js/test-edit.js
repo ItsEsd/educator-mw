@@ -200,11 +200,13 @@ document.addEventListener("DOMContentLoaded", function () {
       jQuery("#matched").html("Not Matching").css("font-size", "12px");
       document.getElementById("psconfirmed").disabled = true;
     }
-    var k =
-      Math.random().toString(26).substring(2, 7) +
-      Math.random().toString(26).substring(2, 7);
+    var k = Array.from(crypto.getRandomValues(new Uint8Array(40)))
+      .map((b) => "abcdefghijklmnopqrstuvwxyz0123456789"[b % 36])
+      .join("");
+
+    k = k.substring(0, 20) + "-" + k.substring(20, 40);
     var edud = document.getElementById("eduid").value;
-    document.getElementById("examid").value = "id-" + btoa(edud) + "-" + k;
+    document.getElementById("examid").value = "exam-" + edud + "-" + k;
   });
 
   $("#cridtwo").on("submit", function (event) {
