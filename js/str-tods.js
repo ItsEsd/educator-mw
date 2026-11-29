@@ -369,6 +369,7 @@ srcandsvex.addEventListener("submit", (event) => {
             }
           }
           for (var v = 0; v < lenstren; v++) {
+            console.log("Index:", v + 2, "Value:", sprestren[v + 2]);
             if (stenid == JSON.parse(sprestren[v + 2])) {
               var stname = sprestren[v];
               break;
@@ -750,7 +751,7 @@ function shoeprevexresult(label) {
   performancecheckexam(examid, JSON.stringify(enpass));
 }
 
-function performancecheckexam(examid, enpass) {
+function performancecheckexam(examid, exmpass) {
   $(".otserviceinfo").hide();
   $("#stresultall").empty();
   var url1 = "https://script.google.com/macros/s/";
@@ -761,9 +762,9 @@ function performancecheckexam(examid, enpass) {
     url2 +
     "/exec" +
     "?exmid=" +
-    encodeURIComponent(exid) +
+    encodeURIComponent(examid) +
     "&exmps=" +
-    encodeURIComponent(expass) +
+    encodeURIComponent(exmpass) +
     "&action=gentestrd";
   $("#loaderback").slideDown();
   $.getJSON(
