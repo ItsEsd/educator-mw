@@ -314,7 +314,7 @@ srcandsvex.addEventListener("submit", (event) => {
   var expass = JSON.stringify($("#cppass").val());
   var url1 = "https://script.google.com/macros/s/";
   var url2 =
-    "AKfycbz-vn7L1ADK64UxBaR7MyCN6_6LOeg_ahOb28sA4YtNIXHqQZvwm1iSaXVma8lFAbGH";
+    "AKfycbyDk5R45PPkZBa-iSC22_ZFqdn_H4Y8fmEexD0Chx2jif8yad5-IpLpK1DeueUbDkqqfg";
   var url =
     url1 +
     url2 +
@@ -756,7 +756,7 @@ function performancecheckexam(examid, exmpass) {
   $("#stresultall").empty();
   var url1 = "https://script.google.com/macros/s/";
   var url2 =
-    "AKfycbz-vn7L1ADK64UxBaR7MyCN6_6LOeg_ahOb28sA4YtNIXHqQZvwm1iSaXVma8lFAbGH";
+    "AKfycbyDk5R45PPkZBa-iSC22_ZFqdn_H4Y8fmEexD0Chx2jif8yad5-IpLpK1DeueUbDkqqfg";
   var url =
     url1 +
     url2 +
